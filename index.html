@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MindCare - Cuida tu mente</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tipografía -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <main class="app">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="logo">💜 MindCare</div>
+      <h1>Cuida tu mente</h1>
+      <p>Encuentra paz y equilibrio cada día.</p>
+      <button id="openModal">Ver consejo</button>
+    </header>
+
+    <!-- TARJETAS -->
+    <section class="cards">
+      <div class="card stress">
+        <h3>Estrés</h3>
+        <p>Consejos para manejar el estrés diario.</p>
+      </div>
+
+      <div class="card anxiety">
+        <h3>Ansiedad</h3>
+        <p>Estrategias para calmar la mente.</p>
+      </div>
+
+      <div class="card care">
+        <h3>Autocuidado</h3>
+        <p>Hábitos saludables para tu bienestar.</p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN REACT -->
+    <section class="react-section">
+      <div id="react-root"></div>
+    </section>
+
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <span id="closeModal">✕</span>
+      <h2>Consejo del día</h2>
+      <p id="consejoTexto">
+        Respira profundamente y recuerda que está bien avanzar a tu propio ritmo.
+      </p>
+      <button id="closeBtn">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- JavaScript normal -->
+  <script src="script.js"></script>
+
+  <!-- React CDN -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Archivo React -->
+  <script type="text/babel" src="react-section.js"></script>
+
+</body>
+</html>

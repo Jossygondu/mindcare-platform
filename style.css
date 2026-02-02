@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #e6ddff, #f6f4fb);
+  min-height: 100vh;
+}
+
+/* Fondo con ondas suaves */
+.background {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, #d8c7ff, transparent 60%);
+  z-index: -1;
+}
+
+/* Contenedor principal */
+.app {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  padding: 40px;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding-bottom: 30px;
+}
+
+.logo {
+  font-weight: 700;
+  color: #7a6ccf;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #6a5acd;
+}
+
+.header p {
+  color: #6c757d;
+  margin: 15px 0 25px;
+}
+
+.header button {
+  background: linear-gradient(135deg, #5fd1a5, #4dbf9c);
+  color: white;
+  border: none;
+  padding: 14px 35px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* TARJETAS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.stress {
+  background: linear-gradient(180deg, #e7ddff, #f5f1ff);
+}
+
+.anxiety {
+  background: linear-gradient(180deg, #dff5ec, #f1fbf7);
+}
+
+.care {
+  background: linear-gradient(180deg, #ffe3ec, #fff3f7);
+}
+
+.card h3 {
+  color: #5a4db2;
+  margin-bottom: 10px;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.modal-box {
+  background: white;
+  max-width: 380px;
+  margin: 15% auto;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.modal-box h2 {
+  color: #6a5acd;
+}
+
+.modal-box p {
+  margin: 20px 0;
+  color: #555;
+}
+
+.modal-box button {
+  background: #5fd1a5;
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+#closeModal {
+  float: right;
+  cursor: pointer;
+}
+.react-box {
+  background-color: #e8def8;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 600px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.react-box h2 {
+  color: #6a4bcf;
+}
+
+.react-box p {
+  color: #444;
+  font-size: 16px;
+}
